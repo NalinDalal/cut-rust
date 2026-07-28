@@ -1,0 +1,7 @@
+[package]
+name = "cut-rust"
+version = "0.1.0"
+edition = "2024"
+description = "A Rust implementation of the cut command for extracting fields and characters from text."
+
+[dependencies]
